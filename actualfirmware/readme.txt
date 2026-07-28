@@ -1,1 +1,2 @@
-actual firmware for TTH controller
+Прошивка для контроллера напряжений. 
+Версия TT.0.1.3
